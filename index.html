@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css?v=27">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+        </button>
+      </li>
+
+    </ul>
+  </nav>
+
+  <header class="hero">
+
+
+    <div class="hero-content">
+      <div class="hero-image-container">
+        <img src="images/profile_circle.jpg" alt="Manuja Chelaka Nishshanka" class="hero-img-large">
+      </div>
+      <div class="hero-text">
+        <h1>Manuja Chelaka Nishshanka</h1>
+        <p>Full-Stack Development | AI Integration | Cybersecurity</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="mycv.pdf" class="btn btn-outline" download>Download CV</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <div class="about-card">
+      <p id="about-text">I am an undergraduate at the <b>Faculty of Computing, University of Sri Jayewardenepura</b>,
+        where I am honing my skills at the intersection of software development and innovative technology. With a solid
+        foundation in <b>Python</b> and <b>Full-Stack Web Development</b>, I enjoy bridging the gap between complex
+        backend logic and intuitive user experiences. My academic journey has sparked a deep interest in
+        <b>Cybersecurity</b>, <b>Cryptography</b>, and <b>AI</b>, and I am constantly exploring how these fields can be
+        integrated to build secure, intelligent systems for the future.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="bg-alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skill-box">
+          <span class="title">Front-End Web Development</span>
+          <div class="skill-bar">
+            <span class="skill-per html" data-width="80%">
+              <span class="tooltip">80%</span>
+            </span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <span class="title">Backend Web Development</span>
+          <div class="skill-bar">
+            <span class="skill-per css" data-width="80%">
+              <span class="tooltip">80%</span>
+            </span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <span class="title">Python</span>
+          <div class="skill-bar">
+            <span class="skill-per js" data-width="60%">
+              <span class="tooltip">60%</span>
+            </span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <span class="title">Business Administration</span>
+          <div class="skill-bar">
+            <span class="skill-per python" data-width="85%">
+              <span class="tooltip">85%</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <article class="project-card">
+        <div class="project-image">
+          <img src="images/cafe_sienna.png" alt="Cafe Sienna Website Mockup">
+        </div>
+        <h3>Cafe Sienna</h3>
+        <p>A sophisticated web application for an artisan coffee house, featuring a digital menu and reservation system.
+        </p>
+        <div class="project-footer">
+          <a href="https://github.com/ManujaChelaka/cafe-sienna-web" target="_blank" rel="noopener noreferrer"
+            class="btn project-btn">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-image">
+          <img src="images/movie_analyser_new.jpg" alt="Movie Sentiment Analyser">
+        </div>
+        <h3>Sentiment Movie Reviews analyser</h3>
+        <p>Deep Learning Sentiment Analysis Dashboard built with Python and Flask.</p>
+        <div class="project-footer">
+          <a href="https://github.com/ManujaChelaka/Movie-Review-AI" target="_blank" rel="noopener noreferrer"
+            class="btn project-btn">View Project</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-image">
+          <img src="images/slide_puzzle_new.jpg" alt="Slide Puzzle Game">
+        </div>
+        <h3>Slide Puzzle</h3>
+        <p>A classic tile-sliding puzzle game developed using Java GUI Swing functions.</p>
+        <div class="project-footer">
+          <a href="https://github.com/ManujaChelaka/Slide-Puzzle" target="_blank" rel="noopener noreferrer"
+            class="btn project-btn">Play Game</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact" class="bg-alt">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <div class="contact-wrapper">
+        <a href="mailto:manujachelaka@gmail.com" class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>Email</span>
+        </a>
+        <a href="tel:0742950540" class="contact-item">
+          <i class="fas fa-phone"></i>
+          <span>Call</span>
+        </a>
+        <a href="https://linkedin.com/in/manujachelaka" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fab fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/ManujaChelaka" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fab fa-github"></i>
+          <span>GitHub</span>
+        </a>
+      </div>
+
+      <div class="form-container">
+        <h3>Or Send Me a Message</h3>
+        <form id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    <p>&copy; 2026 Developer Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js?v=8"></script>
+</body>
+
+</html>
